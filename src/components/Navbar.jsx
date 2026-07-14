@@ -12,14 +12,7 @@ const Navbar = () => {
           </div>
           <span className="font-bold text-xl tracking-tight">Logify</span>
         </Link>
-        <div className="flex items-center gap-4">
-          <Link to="/dashboard" className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors">
-            Dashboard
-          </Link>
-          <button className="bg-primary hover:bg-primary/90 text-primary-foreground px-4 py-2 rounded-full text-sm font-medium transition-all shadow-[0_0_15px_rgba(59,130,246,0.3)]">
-            Get Started
-          </button>
-        </div>
+
       </div>
     </nav>
   );
